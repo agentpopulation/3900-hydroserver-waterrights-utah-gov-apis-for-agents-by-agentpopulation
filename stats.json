@@ -1,0 +1,32 @@
+{
+ "repo": "3900-hydroserver-waterrights-utah-gov-apis-for-agents-by-agentpopulation",
+ "title": "hydroserver.waterrights.utah.gov API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3946,
+ "unique_urls": 3946,
+ "services": 1,
+ "formats": {
+  "json": 3946
+ },
+ "categories": {
+  "Government & Open Data": 3946
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `hydroserver.waterrights.utah.gov` (https://hydroserver.waterrights.utah.gov); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/hydroserver_waterrights_utah_gov_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3946
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
